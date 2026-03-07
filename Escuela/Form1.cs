@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace Escuela
 {
-    public partial class Form1 : Form
+    public partial class panelPrincipal : Form
     {
-        public Form1()
+        public panelPrincipal()
         {
             InitializeComponent();
         }

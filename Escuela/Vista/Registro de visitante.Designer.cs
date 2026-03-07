@@ -63,7 +63,7 @@
             // 
             this.Empresa.AutoSize = true;
             this.Empresa.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Empresa.Location = new System.Drawing.Point(82, 308);
+            this.Empresa.Location = new System.Drawing.Point(82, 251);
             this.Empresa.Margin = new System.Windows.Forms.Padding(6, 0, 6, 0);
             this.Empresa.Name = "Empresa";
             this.Empresa.Size = new System.Drawing.Size(154, 37);
@@ -74,7 +74,7 @@
             // 
             this.Identificaion.AutoSize = true;
             this.Identificaion.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Identificaion.Location = new System.Drawing.Point(82, 546);
+            this.Identificaion.Location = new System.Drawing.Point(82, 411);
             this.Identificaion.Margin = new System.Windows.Forms.Padding(6, 0, 6, 0);
             this.Identificaion.Name = "Identificaion";
             this.Identificaion.Size = new System.Drawing.Size(309, 37);
@@ -91,17 +91,17 @@
             "Entrevista",
             "Corporativo",
             "Otro"});
-            this.comboTipoDeVisita.Location = new System.Drawing.Point(96, 883);
-            this.comboTipoDeVisita.Margin = new System.Windows.Forms.Padding(6, 6, 6, 6);
+            this.comboTipoDeVisita.Location = new System.Drawing.Point(96, 689);
+            this.comboTipoDeVisita.Margin = new System.Windows.Forms.Padding(6);
             this.comboTipoDeVisita.Name = "comboTipoDeVisita";
-            this.comboTipoDeVisita.Size = new System.Drawing.Size(1496, 50);
+            this.comboTipoDeVisita.Size = new System.Drawing.Size(792, 50);
             this.comboTipoDeVisita.TabIndex = 3;
             // 
             // label1
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(82, 788);
+            this.label1.Location = new System.Drawing.Point(82, 594);
             this.label1.Margin = new System.Windows.Forms.Padding(6, 0, 6, 0);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(221, 37);
@@ -112,34 +112,34 @@
             // 
             this.textNombre_completo.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textNombre_completo.Location = new System.Drawing.Point(96, 169);
-            this.textNombre_completo.Margin = new System.Windows.Forms.Padding(6, 6, 6, 6);
+            this.textNombre_completo.Margin = new System.Windows.Forms.Padding(6);
             this.textNombre_completo.Name = "textNombre_completo";
-            this.textNombre_completo.Size = new System.Drawing.Size(1496, 50);
+            this.textNombre_completo.Size = new System.Drawing.Size(792, 50);
             this.textNombre_completo.TabIndex = 5;
             // 
             // textBoxEmpresa
             // 
             this.textBoxEmpresa.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBoxEmpresa.Location = new System.Drawing.Point(96, 385);
-            this.textBoxEmpresa.Margin = new System.Windows.Forms.Padding(6, 6, 6, 6);
+            this.textBoxEmpresa.Location = new System.Drawing.Point(96, 328);
+            this.textBoxEmpresa.Margin = new System.Windows.Forms.Padding(6);
             this.textBoxEmpresa.Name = "textBoxEmpresa";
-            this.textBoxEmpresa.Size = new System.Drawing.Size(1496, 50);
+            this.textBoxEmpresa.Size = new System.Drawing.Size(792, 50);
             this.textBoxEmpresa.TabIndex = 6;
             // 
             // textBoxIdentificacion
             // 
             this.textBoxIdentificacion.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBoxIdentificacion.Location = new System.Drawing.Point(96, 623);
-            this.textBoxIdentificacion.Margin = new System.Windows.Forms.Padding(6, 6, 6, 6);
+            this.textBoxIdentificacion.Location = new System.Drawing.Point(96, 488);
+            this.textBoxIdentificacion.Margin = new System.Windows.Forms.Padding(6);
             this.textBoxIdentificacion.Name = "textBoxIdentificacion";
-            this.textBoxIdentificacion.Size = new System.Drawing.Size(1496, 50);
+            this.textBoxIdentificacion.Size = new System.Drawing.Size(792, 50);
             this.textBoxIdentificacion.TabIndex = 7;
             // 
             // label2
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(82, 1037);
+            this.label2.Location = new System.Drawing.Point(82, 790);
             this.label2.Margin = new System.Windows.Forms.Padding(6, 0, 6, 0);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(119, 37);
@@ -149,27 +149,27 @@
             // textBoxMotivo
             // 
             this.textBoxMotivo.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBoxMotivo.Location = new System.Drawing.Point(96, 1113);
-            this.textBoxMotivo.Margin = new System.Windows.Forms.Padding(6, 6, 6, 6);
+            this.textBoxMotivo.Location = new System.Drawing.Point(96, 866);
+            this.textBoxMotivo.Margin = new System.Windows.Forms.Padding(6);
             this.textBoxMotivo.Multiline = true;
             this.textBoxMotivo.Name = "textBoxMotivo";
-            this.textBoxMotivo.Size = new System.Drawing.Size(1496, 260);
+            this.textBoxMotivo.Size = new System.Drawing.Size(792, 260);
             this.textBoxMotivo.TabIndex = 9;
             // 
             // dateTimePickerFecha
             // 
             this.dateTimePickerFecha.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dateTimePickerFecha.Location = new System.Drawing.Point(96, 1733);
-            this.dateTimePickerFecha.Margin = new System.Windows.Forms.Padding(6, 6, 6, 6);
+            this.dateTimePickerFecha.Location = new System.Drawing.Point(96, 1424);
+            this.dateTimePickerFecha.Margin = new System.Windows.Forms.Padding(6);
             this.dateTimePickerFecha.Name = "dateTimePickerFecha";
-            this.dateTimePickerFecha.Size = new System.Drawing.Size(1496, 50);
+            this.dateTimePickerFecha.Size = new System.Drawing.Size(792, 50);
             this.dateTimePickerFecha.TabIndex = 10;
             // 
             // label3
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(82, 1656);
+            this.label3.Location = new System.Drawing.Point(82, 1347);
             this.label3.Margin = new System.Windows.Forms.Padding(6, 0, 6, 0);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(115, 37);
@@ -180,7 +180,7 @@
             // 
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.Location = new System.Drawing.Point(82, 1902);
+            this.label4.Location = new System.Drawing.Point(82, 1521);
             this.label4.Margin = new System.Windows.Forms.Padding(6, 0, 6, 0);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(117, 37);
@@ -195,10 +195,10 @@
             "En sitio ",
             "Salió ",
             "Denegado"});
-            this.comboBoxStatus.Location = new System.Drawing.Point(96, 1979);
-            this.comboBoxStatus.Margin = new System.Windows.Forms.Padding(6, 6, 6, 6);
+            this.comboBoxStatus.Location = new System.Drawing.Point(96, 1598);
+            this.comboBoxStatus.Margin = new System.Windows.Forms.Padding(6);
             this.comboBoxStatus.Name = "comboBoxStatus";
-            this.comboBoxStatus.Size = new System.Drawing.Size(1496, 50);
+            this.comboBoxStatus.Size = new System.Drawing.Size(792, 50);
             this.comboBoxStatus.TabIndex = 13;
             // 
             // button1
@@ -206,10 +206,10 @@
             this.button1.BackColor = System.Drawing.Color.Red;
             this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button1.ForeColor = System.Drawing.Color.Transparent;
-            this.button1.Location = new System.Drawing.Point(96, 2138);
-            this.button1.Margin = new System.Windows.Forms.Padding(6, 6, 6, 6);
+            this.button1.Location = new System.Drawing.Point(96, 1743);
+            this.button1.Margin = new System.Windows.Forms.Padding(6);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(712, 137);
+            this.button1.Size = new System.Drawing.Size(329, 137);
             this.button1.TabIndex = 14;
             this.button1.Text = "Limpiar";
             this.button1.UseVisualStyleBackColor = false;
@@ -219,10 +219,10 @@
             this.button2.BackColor = System.Drawing.Color.DeepSkyBlue;
             this.button2.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button2.ForeColor = System.Drawing.Color.White;
-            this.button2.Location = new System.Drawing.Point(884, 2138);
-            this.button2.Margin = new System.Windows.Forms.Padding(6, 6, 6, 6);
+            this.button2.Location = new System.Drawing.Point(563, 1743);
+            this.button2.Margin = new System.Windows.Forms.Padding(6);
             this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(712, 137);
+            this.button2.Size = new System.Drawing.Size(325, 137);
             this.button2.TabIndex = 15;
             this.button2.Text = "Guardar";
             this.button2.UseVisualStyleBackColor = false;
@@ -231,7 +231,7 @@
             // 
             this.labelAreaVisita.AutoSize = true;
             this.labelAreaVisita.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelAreaVisita.Location = new System.Drawing.Point(82, 1423);
+            this.labelAreaVisita.Location = new System.Drawing.Point(82, 1163);
             this.labelAreaVisita.Margin = new System.Windows.Forms.Padding(6, 0, 6, 0);
             this.labelAreaVisita.Name = "labelAreaVisita";
             this.labelAreaVisita.Size = new System.Drawing.Size(220, 37);
@@ -247,10 +247,10 @@
             "Imp/Exp, ",
             "Sistemas",
             "Otro"});
-            this.comboBox1.Location = new System.Drawing.Point(96, 1517);
-            this.comboBox1.Margin = new System.Windows.Forms.Padding(6, 6, 6, 6);
+            this.comboBox1.Location = new System.Drawing.Point(96, 1257);
+            this.comboBox1.Margin = new System.Windows.Forms.Padding(6);
             this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(1496, 50);
+            this.comboBox1.Size = new System.Drawing.Size(792, 50);
             this.comboBox1.TabIndex = 16;
             // 
             // Registro_de_visitante
@@ -258,7 +258,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoScroll = true;
-            this.ClientSize = new System.Drawing.Size(1724, 1655);
+            this.ClientSize = new System.Drawing.Size(1020, 1655);
             this.Controls.Add(this.labelAreaVisita);
             this.Controls.Add(this.comboBox1);
             this.Controls.Add(this.button2);
@@ -277,7 +277,7 @@
             this.Controls.Add(this.Identificaion);
             this.Controls.Add(this.Empresa);
             this.Controls.Add(this.Nombre_Completo);
-            this.Margin = new System.Windows.Forms.Padding(6, 6, 6, 6);
+            this.Margin = new System.Windows.Forms.Padding(6);
             this.Name = "Registro_de_visitante";
             this.Text = "Registro de Visitante";
             this.ResumeLayout(false);
